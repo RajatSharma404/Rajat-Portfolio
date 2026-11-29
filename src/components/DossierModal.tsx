@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Download, ExternalLink, Printer, X } from 'lucide-react'
+import { Download, ExternalLink, X } from 'lucide-react'
 import { EXPERIENCES, HONORS, PROFILE, PROJECTS } from '@/data/portfolioData'
 
 interface DossierModalProps {
@@ -93,14 +93,6 @@ export function DossierModal({ open, onClose }: DossierModalProps) {
                 </a>
                 <button
                   type="button"
-                  onClick={() => window.print()}
-                  className="inline-flex items-center gap-1.5 border border-[var(--rule-strong)] bg-[var(--bg-panel)] px-3 py-1.5 font-mono-tech text-[11px] text-[var(--ink)] hover:border-[var(--accent)]"
-                >
-                  <Printer className="h-3.5 w-3.5" />
-                  <span className="hidden sm:inline">Print</span>
-                </button>
-                <button
-                  type="button"
                   onClick={onClose}
                   aria-label="Close dossier"
                   className="flex h-8 w-8 items-center justify-center border border-[var(--rule)] text-[var(--ink-muted)] hover:text-[var(--ink)]"
@@ -174,6 +166,8 @@ export function DossierModal({ open, onClose }: DossierModalProps) {
                       <span>·</span>
                       <span>github.com/RajatSharma404</span>
                       <span>·</span>
+                      <span>rajatsharma.runs-on.dev</span>
+                      <span>·</span>
                       <span>dsa-ready.vercel.app</span>
                     </div>
                   </div>
@@ -233,6 +227,9 @@ export function DossierModal({ open, onClose }: DossierModalProps) {
                       <p className="text-xs text-[var(--ink-secondary)]">
                         {PROFILE.education.degree} ({PROFILE.education.period}) · CGPA{' '}
                         {PROFILE.education.cgpa}
+                      </p>
+                      <p className="mt-1 text-xs text-[var(--ink-muted)]">
+                        Class XII (Senior Secondary): {PROFILE.education.class12}
                       </p>
                     </div>
                     <div>

@@ -67,7 +67,7 @@ export function ContactFooter({ onOpenResume }: ContactFooterProps) {
               className="inline-flex items-center gap-2 border border-[var(--rule-strong)] bg-[var(--bg-panel)] px-5 py-4 font-mono-tech text-xs uppercase tracking-[0.14em] text-[var(--ink)] hover:border-[var(--accent)] hover:text-[var(--accent)]"
             >
               <FileText className="h-4 w-4" />
-              <span>View / Print Dossier</span>
+              <span>View Dossier</span>
             </button>
           </div>
         </div>

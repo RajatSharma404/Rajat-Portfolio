@@ -73,13 +73,13 @@ export function HeroSection({
 
         {/* Main 12-Col Editorial Grid */}
         <div className="grid grid-cols-12 items-end gap-8 lg:gap-10">
-          <div className="col-span-12 min-w-0 lg:col-span-8">
-            <h1 className="font-display text-[clamp(1.78rem,0.98rem+4vw,5.35rem)] font-extrabold uppercase leading-[0.9] tracking-[-0.04em] text-[var(--ink)]">
+          <div className="col-span-12 min-w-0 @container lg:col-span-8">
+            <h1 className="font-display text-[clamp(1.65rem,7.8cqi,4.35rem)] font-extrabold uppercase leading-[0.9] tracking-[-0.04em] text-[var(--ink)]">
               <span data-hero-reveal className="block whitespace-nowrap">
                 FULL-STACK &amp;
               </span>
               <span data-hero-reveal className="mt-1 flex flex-wrap items-baseline gap-x-3 sm:gap-x-4">
-                <em className="font-serif-editorial text-[clamp(2.4rem,1.25rem+5.2vw,6.5rem)] font-normal lowercase italic tracking-[-0.02em] text-[var(--accent)]">
+                <em className="font-serif-editorial text-[clamp(2.25rem,10.2cqi,5.6rem)] font-normal lowercase italic tracking-[-0.02em] text-[var(--accent)]">
                   Web
                 </em>
                 <span>ENGINEER</span>

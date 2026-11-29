@@ -81,6 +81,7 @@ export const PROFILE = {
   availability: 'OPEN FOR FULL-STACK / WEB & AI ENGINEER ROLES',
   email: 'rajat.sharma.myid1@gmail.com',
   phone: '+91 9810895404',
+  website: 'https://rajatsharma.runs-on.dev',
   resumeUrl: '/Rajat_Sharma_FullStack_Developer.pdf',
   github: 'https://github.com/RajatSharma404',
   linkedin: 'https://www.linkedin.com/in/rajat-sharma-9a053128b',
@@ -91,6 +92,7 @@ export const PROFILE = {
     degree: 'B.Tech in Computer Science & Engineering',
     period: '2023 — 2027',
     cgpa: '7.2 / 10.0',
+    class12: '62.8% (Kanpur, India)',
     coursework: [
       'Data Structures & Algorithms',
       'Operating Systems',
@@ -271,7 +273,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
       },
     ],
     githubUrl: 'https://github.com/RajatSharma404/ghost-ai',
-    liveUrl: 'https://ghost-ai-omega-ten.vercel.app',
+    liveUrl: 'https://ghost-ai-rosy-nine.vercel.app',
   },
   {
     id: 'graphrag',

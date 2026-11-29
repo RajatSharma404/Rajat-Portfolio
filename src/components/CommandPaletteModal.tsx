@@ -134,7 +134,7 @@ export function CommandPaletteModal({
                   >
                     <span className="flex items-center gap-2">
                       <FileText className="h-3.5 w-3.5 text-[var(--accent)]" />
-                      Open Printable Engineering Dossier &amp; Telemetry Ledger
+                      Open Engineering Dossier &amp; Resume PDF
                     </span>
                     <span className="text-[10px] text-[var(--ink-muted)]">DOSSIER</span>
                   </button>
